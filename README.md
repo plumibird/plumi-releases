@@ -11,6 +11,8 @@ quando ajuda, quando não faz diferença e qual o risco. E tudo tem volta.
 
 <br>
 
+> **Em breve:** o download abre no lançamento da versão **0.1.0 beta**. Entra no [Discord](https://discord.gg/AX8AQD9GdT) pra saber primeiro.
+
 <a href="https://github.com/plumibird/plumi-releases/releases/latest/download/Plumi-Setup.exe"><img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Plumi--Setup.exe-E8336E?style=for-the-badge&logo=windows11&logoColor=white" alt="Baixar grátis" height="44"></a>
 
 <br>
@@ -83,7 +85,7 @@ quando ajuda, quando não faz diferença e qual o risco. E tudo tem volta.
 
 ## Instalar
 
-1. Baixe o **[Plumi-Setup.exe](https://github.com/plumibird/plumi-releases/releases/latest/download/Plumi-Setup.exe)**.
+1. Quando a 0.1.0 beta sair, baixe o **[Plumi-Setup.exe](https://github.com/plumibird/plumi-releases/releases/latest/download/Plumi-Setup.exe)**.
 2. Abra o arquivo. O Windows pode mostrar **"O Windows protegeu o computador"**.
 3. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 

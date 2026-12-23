@@ -13,11 +13,11 @@ quando ajuda, quando não faz diferença e qual o risco. E tudo tem volta.
 
 > **Em breve:** o download abre no lançamento da versão **0.1.0 beta**. Entra no [Discord](https://discord.gg/AX8AQD9GdT) pra saber primeiro.
 
-<a href="https://github.com/plumibird/plumi-releases/releases/latest/download/Plumi-Setup.exe"><img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Plumi--Setup.exe-E8336E?style=for-the-badge&logo=windows11&logoColor=white" alt="Baixar grátis" height="44"></a>
+<a href="https://plumibird.github.io/baixar"><img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Plumi--Setup.exe-E8336E?style=for-the-badge&logo=windows11&logoColor=white" alt="Baixar grátis" height="44"></a>
 
 <br>
 
-<a href="https://github.com/plumibird/plumi-releases/releases/latest"><img src="https://img.shields.io/github/v/release/plumibird/plumi-releases?label=vers%C3%A3o&color=FF6B3D&style=flat-square" alt="Versão"></a>
+<img src="https://img.shields.io/badge/vers%C3%A3o-0.1.0%20beta%20em%20breve-FF6B3D?style=flat-square" alt="Versão 0.1.0 beta em breve">
 <img src="https://img.shields.io/badge/Windows-11%20%C2%B7%2064%20bits-2B2B2B?style=flat-square" alt="Windows 11">
 <img src="https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-3BA776?style=flat-square" alt="Grátis">
 <a href="https://discord.gg/AX8AQD9GdT"><img src="https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
@@ -85,7 +85,7 @@ quando ajuda, quando não faz diferença e qual o risco. E tudo tem volta.
 
 ## Instalar
 
-1. Quando a 0.1.0 beta sair, baixe o **[Plumi-Setup.exe](https://github.com/plumibird/plumi-releases/releases/latest/download/Plumi-Setup.exe)**.
+1. Quando a 0.1.0 beta sair, baixe o **Plumi-Setup.exe** pela [página de download](https://plumibird.github.io/baixar).
 2. Abra o arquivo. O Windows pode mostrar **"O Windows protegeu o computador"**.
 3. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 

@@ -21,7 +21,7 @@ quando ajuda, quando não faz diferença e qual o risco. E tudo tem volta.
 <a href="https://discord.gg/AX8AQD9GdT"><img src="https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 
 <a href="https://plumibird.github.io"><b>Site</b></a> ·
-<a href="https://plumibird.github.io/baixar.html"><b>Como instalar</b></a> ·
+<a href="https://plumibird.github.io/baixar"><b>Como instalar</b></a> ·
 <a href="https://discord.gg/AX8AQD9GdT"><b>Discord</b></a>
 
 <br><br>
@@ -89,7 +89,7 @@ quando ajuda, quando não faz diferença e qual o risco. E tudo tem volta.
 
 > [!NOTE]
 > O aviso aparece porque o instalador ainda não tem certificado digital (custa caro e o Plumi está em beta). Não é vírus.
-> Quer conferir? Cada versão traz o código SHA-256 do arquivo. Passo a passo com imagens em **[como instalar](https://plumibird.github.io/baixar.html)**.
+> Quer conferir? Cada versão traz o código SHA-256 do arquivo. Passo a passo com imagens em **[como instalar](https://plumibird.github.io/baixar)**.
 
 > [!IMPORTANT]
 > Por enquanto o Plumi foi testado **só no Windows 11**. No Windows 10 ele avisa e pode não funcionar direito.
@@ -104,7 +104,7 @@ O Plumi pergunta se pode avisar quando sair versão nova. Se você deixar, ele b
 
 ## Grátis e Pro
 
-O Plumi é **grátis pra sempre**, sem propaganda. O **Pro** libera Modo Jogo, perfis, FPS nas sobreposições, troca de DNS e mais. Tem chave de 1 mês (sem cobrança automática) e vitalício. Veja no [site](https://plumibird.github.io/pro.html).
+O Plumi é **grátis pra sempre**, sem propaganda. O **Pro** libera Modo Jogo, perfis, FPS nas sobreposições, troca de DNS e mais. Tem chave de 1 mês (sem cobrança automática) e vitalício. Veja no [site](https://plumibird.github.io/pro).
 
 <br>
 

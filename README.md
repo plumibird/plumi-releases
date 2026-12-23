@@ -7,7 +7,7 @@
 ### Seu PC mais leve. Sem mentira.
 
 Otimize e personalize o Windows 11 sabendo exatamente o que muda,<br>
-quando ajuda, quando não faz diferença e qual o risco. E tudo tem volta.
+quando ajuda, quando não faz diferença e qual o risco. Cada ajuste tem volta, e o que não tem (como apagar arquivo) avisa antes.
 
 <br>
 
@@ -106,7 +106,7 @@ O Plumi pergunta se pode avisar quando sair versão nova. Se você deixar, ele b
 
 ## Grátis e Pro
 
-O Plumi é **grátis pra sempre**, sem propaganda. O **Pro** libera Modo Jogo, perfis, FPS nas sobreposições, troca de DNS e mais. Tem chave de 1 mês (sem cobrança automática) e vitalício. Veja no [site](https://plumibird.github.io/pro).
+O Plumi é **grátis pra sempre** e sem rastreio. No grátis pode aparecer um anúncio de texto, marcado e sem rastreio; no Pro, nunca. O **Pro** libera Modo Jogo, perfis, FPS nas sobreposições, troca de DNS e mais. Tem chave de 1 mês (sem cobrança automática) e vitalício. Veja no [site](https://plumibird.github.io/pro).
 
 <br>
 
